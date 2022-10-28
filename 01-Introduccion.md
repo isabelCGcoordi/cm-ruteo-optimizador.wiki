@@ -6,39 +6,22 @@ La herramienta de ruteo está compuesta por un módulo de optimización y un mó
 
 La herramienta de ruteo cuenta con tres opciones de ejecución:
 1. Optimización: se usa cuando se va a calcular una ruta nueva.
-2. Reoptimización "best insertion" (BI): se usa cuando se necesita determinar el orden de una nueva parada, pero se quiere respetar la secuencia de la ruta que se tenga ya definida. En ese caso, se va buscar la mejor inserción de esas paradas en la ruta definida. En la instancia se debe dar el orden que se tiene planeado y cuáles paradas ya fueron visitadas.
+2. Reoptimización "best insertion" (BI): se usa cuando se necesita determinar el orden de una nueva parada, pero se quiere respetar la secuencia de la ruta que se tenga ya definida. En ese caso, se va a buscar la mejor inserción de esas paradas en la ruta definida. En la instancia se debe dar el orden que se tiene planeado y cuáles paradas ya fueron visitadas.
 3. Reoptimización "re-routing" (RR): se usa cuando se necesita recalcular el orden de una ruta que está en proceso o activa. En la instancia se debe indicar cuál parada se debe tomar como el nuevo origen y cuáles paradas ya fueron visitadas.
 
 Cada vez que se quiera ejecutar el ruteo en cualquiera de estas tres configuraciones, es necesario enviar la instancia al módulo de optimización, este 
-recibe un archivo de entrada y devuelve un archivo de salida por cada ruta, la cual está asociada a un equipo (junto con un vehículo) y un conjunto de visitas que este debe realizar.
-
-
-Estos archivos tienen una información y un formato establecido, descrito en [Documentación Herramienta de Ruteo](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki)
-
-
-
-
-
-
-
-
-
-Para hablar de la herramienta de ruteo, hay algunos conceptos claves que deben tenerse claros, los cuales se encuentran en la sección [10 Diccionario](10-Diccionario)
-
+recibe un archivo de entrada y devuelve un archivo de salida por cada ruta, la cual está asociada a un equipo y un conjunto de visitas que este debe realizar. La información y el formato establecido para estos archivos, se encuentra en [Archivo de Entrada][10 Diccionario](10-Diccionario) y [Archivo de Salida]
 
 El siguiente diagrama muestra un esquema general del funcionamiento descrito anteriormente:
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/108532045/198063589-09a238c5-c1a3-4905-a863-f09aa535b5b3.png" width="700">
+  <img src="https://user-images.githubusercontent.com/108532045/198423633-57a9002f-706f-4f74-be12-7e7a56d0c13f.png" width="700">
 </p>
-
-
-
-
-Agregar enlaces a diagramas (impact mapping, user story map, diagramas, etc)
 
 
 | See [description](arc42-template-EN#system-scope-and-context) |
 
 ***
-| ^ [index](https://github.com/coordinadora-mercantil/cm-rutero/wiki) | [02 Diagrama Tecnico Detallado](02-Diagrama-Tecnico-Detallado)  > |
+| ^ [index](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki) | [01.1 Problema de Optimización](01.1-Problema-Optimizacion)  > |
+
+
 
