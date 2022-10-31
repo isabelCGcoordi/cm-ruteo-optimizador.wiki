@@ -18,8 +18,6 @@ El siguiente diagrama muestra un esquema general del funcionamiento descrito ant
 </p>
 
 
-| See [description](arc42-template-EN#system-scope-and-context) |
-
 ***
 | ^ [index](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki) | [01.1 Problema de Optimización](01.1-Problema-Optimizacion)  > |
 
