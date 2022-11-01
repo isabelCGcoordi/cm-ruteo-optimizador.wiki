@@ -1,1 +1,1 @@
-En el [diagrama de clases](https://drive.google.com/file/d/1vSMQxz9-ZqMHi9V7oCFmCiu_a9rGPPm2/view?usp=sharing) están todos los elementos 
+En el [diagrama](https://drive.google.com/file/d/1vSMQxz9-ZqMHi9V7oCFmCiu_a9rGPPm2/view?usp=sharing) se detallan todas las clases que se definieron para la implementación del algoritmo del módulo de optimización, las cuales están relacionadas con el problema, el método de solución y la representación de la solución. 
