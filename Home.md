@@ -19,7 +19,7 @@ El siguiente diagrama muestra un esquema general del funcionamiento descrito ant
 
 
 ***
-| ^ [index](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki) | [01.1 Problema de Optimización](01.1-Problema-Optimizacion)  > |
+| ^ [Inicio](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki) | [01.1 Problema de Optimización](01.1-Problema-Optimizacion)  > |
 
 
 
