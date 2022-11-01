@@ -2,7 +2,8 @@
 
 * [Introducción](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki/) 
 
-	* [01 Introducción: Alcance y Contexto](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki/01-Introduccion)  
+	* [Introducción:](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki/) 
+	* [01 Introducción: Alcance y Contexto](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki/01-Introduccion) 
 		* [01.1 Problema de Optimización](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki/01.1-Problema-Optimizacion)
 		* [01.2 Archivo de entrada](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki/01.2-Archivo-Entrada)
 		* [01.3 Archivo de salida](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki/01.3-Archivo-Salida)
