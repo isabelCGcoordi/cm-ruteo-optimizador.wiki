@@ -1,0 +1,1 @@
+En el [diagrama de clases](https://drive.google.com/file/d/1vSMQxz9-ZqMHi9V7oCFmCiu_a9rGPPm2/view?usp=sharing) están todos los elementos 
