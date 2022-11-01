@@ -1,9 +1,10 @@
 # Wiki Navigation
 
 * [01 Introducción](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki)
-	* [01.1 Problema de Optimización](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki/01.1-Problema-Optimizacion)
+	* [01.1 Problema de optimización](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki/01.1-Problema-Optimizacion)
 	* [01.2 Archivo de entrada](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki/01.2-Archivo-Entrada)
 	* [01.3 Archivo de salida](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki/01.3-Archivo-Salida)
+	* [01.4 Método de solución](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki/01.4-Metodo-Solucion)
 * [02 Diagrama Técnico Detallado](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki/02-Diagrama-Tecnico-Detallado) 
 * [03 Limitantes Arquitectónicos](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki/03-Limitantes-Arquitectonicos)  
 * [04 Escenarios de Arquitectura](https://github.com/isabelCGcoordi/cm-ruteo-optimizador/wiki/04-Escenarios-Arquitectura)  
