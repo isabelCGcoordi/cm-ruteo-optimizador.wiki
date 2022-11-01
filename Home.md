@@ -10,7 +10,7 @@ La herramienta de ruteo cuenta con tres opciones de ejecución:
 3. Reoptimización "re-routing" (RR): se usa cuando se necesita recalcular el orden de una ruta que está en proceso o activa. En la instancia se debe indicar cuál parada se debe tomar como el nuevo origen y cuáles paradas ya fueron visitadas.
 
 Cada vez que se quiera ejecutar el ruteo en cualquiera de estas tres configuraciones, es necesario enviar la instancia al módulo de optimización, este 
-recibe un archivo de entrada y devuelve un archivo de salida por cada ruta, la cual está asociada a un equipo y un conjunto de visitas que este debe realizar. Para ver la información y el formato establecido para estos archivos, revisar [01.2 Archivo de entrada](01.2-Archivo-Entrada) y [01.3 Archivo de salida](01.3-Archivo-Salida)
+recibe un [archivo de entrada](01.2-Archivo-Entrada) y devuelve un [archivo de salida](01.3-Archivo-Salida) con una información y un formato establecido por cada ruta, la cual está asociada a un equipo y un conjunto de visitas que este debe realizar. 
 
 El siguiente diagrama muestra un esquema general del funcionamiento descrito anteriormente:
 <p align="center">
