@@ -14,7 +14,7 @@ recibe un [archivo de entrada](01.2-Archivo-Entrada) y devuelve un [archivo de s
 
 El siguiente diagrama muestra un esquema general del funcionamiento descrito anteriormente:
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/108532045/198423633-57a9002f-706f-4f74-be12-7e7a56d0c13f.png" width="700">
+  <img src="https://user-images.githubusercontent.com/108532045/213578197-69a41e67-bc06-4143-8f58-48385a416868.png" width="700">
 </p>
 
 
